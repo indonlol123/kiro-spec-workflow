@@ -1,6 +1,6 @@
 # Kiro Spec Workflow
 
-Repo ini kubuat setelah menyelesaikan kelas Kiro di Dicoding, lulus skor 100
+Repo ini kubuat setelah menyelesaikan kelas Kiro di Dicoding
 tanggal 17 Desember 2026. Daripada materinya cuma jadi catatan, aku coba
 terapkan sendiri cara kerja spec-driven yang diajarkan di kelas itu.
 
